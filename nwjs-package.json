@@ -1,0 +1,23 @@
+{
+  "name": "红丽写作",
+  "main": "dist/index.html",
+  "version": "1.0.0",
+  "description": "专业的AI智能小说创作工具",
+  "window": {
+    "title": "红丽写作 - AI智能小说创作工具",
+    "icon": "dist/vite.svg",
+    "width": 1200,
+    "height": 800,
+    "min_width": 800,
+    "min_height": 600,
+    "position": "center",
+    "resizable": true
+  },
+  "webkit": {
+    "plugin": true,
+    "java": false,
+    "page-cache": false
+  },
+  "chromium-args": "--disable-web-security --allow-running-insecure-content",
+  "node-remote": "*://*"
+}

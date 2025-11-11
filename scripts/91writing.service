@@ -1,0 +1,15 @@
+[Unit]
+Description=红丽写作 Docker Application
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/path/to/红丽写作
+ExecStart=/usr/bin/docker-compose --profile prod up -d
+ExecStop=/usr/bin/docker-compose --profile prod down
+TimeoutStartSec=0
+
+[Install]
+WantedBy=multi-user.target

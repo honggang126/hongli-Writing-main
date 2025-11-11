@@ -1,0 +1,35 @@
+{
+  "name": "novel-writing-electron",
+  "version": "1.0.0",
+  "description": "红丽写作 - 桌面版",
+  "main": "simple-electron.js",
+  "scripts": {
+    "start": "electron simple-electron.js",
+    "build": "electron-builder",
+    "dist": "electron-builder --publish=never"
+  },
+  "build": {
+    "appId": "com.novel.writing.app",
+    "productName": "红丽写作",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "simple-electron.js"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  }
+}

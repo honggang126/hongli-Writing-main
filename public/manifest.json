@@ -1,0 +1,17 @@
+{
+  "name": "红丽写作 - AI智能小说创作工具",
+  "short_name": "红丽写作",
+  "description": "专业的AI智能小说创作工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#409eff",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "32x32",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["productivity", "writing"]
+}
